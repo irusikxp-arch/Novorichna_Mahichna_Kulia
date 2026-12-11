@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100c2b"><meta name="description" content="Новорічна магічна куля — персональні святкові передбачення.">
+  <title>Новорічна магічна куля</title><link rel="preload" as="image" href="assets/main-workshop.webp"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow-layer" aria-hidden="true" id="snowLayer"></div><div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <main class="app-shell">
+    <header class="topbar"><a class="brand" href="#" aria-label="На головну"><span class="brand-mark">✦</span><span>ЗИМОВА МАЙСТЕРНЯ</span></a>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false"><span id="soundIcon">♫</span><span id="soundLabel">Звук вимкнено</span></button>
+    </header>
+    <section class="hero-screen" id="homeScreen">
+      <div class="hero-copy">
+        <div id="entryPanel">
+          <p class="eyebrow"><span class="eyebrow-star">✧</span> ЗИМОВА ЧАРІВНА ПРИГОДА <span class="eyebrow-star">✧</span></p>
+          <h1>НОВОРІЧНА<br><span>МАГІЧНА КУЛЯ</span></h1>
+          <p class="subtitle">Персональне новорічне передбачення</p>
+          <p class="intro">Загадай бажання, налаштуйся на диво та дозволь магії відкрити тобі маленьку підказку на новий рік.</p>
+          <div class="form-panel"><label for="studentName">Твоє ім’я</label><input id="studentName" type="text" maxlength="32" autocomplete="given-name" placeholder="Введи своє ім’я" required>
+            <p class="form-error" id="formError" role="alert" aria-live="polite"></p><button class="magic-button" id="revealButton" type="button"><span class="button-spark">✦</span> ВІДКРИТИ ПЕРЕДБАЧЕННЯ <span class="button-spark">✦</span></button>
+            <p class="privacy-note">Без реєстрації • Лише трохи новорічної магії</p>
+          </div>
+        </div>
+        <div class="after-panel" id="afterPanel" hidden>
+          <p class="eyebrow">✧ ТВОЄ ОСОБИСТЕ ПЕРЕДБАЧЕННЯ ✧</p><h2>Куля відкрила таємницю!</h2>
+          <p class="result-greeting" id="resultGreeting"></p>
+          <p class="result-instruction">Твоє передбачення вже сяє всередині кришталевої кулі. Збережи його на згадку!</p>
+          <div class="result-actions"><button class="magic-button" id="downloadButton" type="button">↓ ЗАВАНТАЖИТИ ЛИСТІВКУ PNG</button><button class="secondary-button" id="anotherButton" type="button">✧ ОТРИМАТИ ЩЕ ОДНЕ</button><button class="text-button" id="homeButton" type="button">← ПОВЕРНУТИСЯ НА ГОЛОВНУ</button></div>
+          <p class="download-status" id="downloadStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="hero-art-wrap" id="heroArtWrap"><div class="art-glow" aria-hidden="true"></div>
+        <img class="hero-art" src="assets/main-workshop.webp" alt="Чарівниця, білий котик і сяюча кришталева куля у зимовій майстерні">
+        <div class="orb-message" id="orbMessage" aria-live="polite"><span class="orb-topper">✧ ЗОРЯНА ПІДКАЗКА ✧</span><p id="orbPrediction"></p><span class="orb-name" id="orbStudent"></span></div>
+        <div class="orb-rays" aria-hidden="true"></div><div class="orb-sparkle sparkle-a" aria-hidden="true">✦</div><div class="orb-sparkle sparkle-b" aria-hidden="true">✧</div>
+        <div class="art-caption"><span>✧</span> Торкнися магії — відкрий своє диво <span>✧</span></div>
+      </div>
+    </section>
+    <footer class="site-footer"><span>Створено з новорічною магією</span><span class="footer-author">Автор — Ірина Тесленок</span></footer>
+  </main>
+  <div class="magic-overlay" id="magicOverlay" hidden><div class="loading-orb"><span>✦</span></div><p>Куля збирає для тебе зоряні підказки…</p></div>
+  <script src="assets/main-workshop-data.js"></script>
+  <script src="app.js"></script>
+</body></html>
